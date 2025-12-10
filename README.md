@@ -1,16 +1,25 @@
-## Hi there 👋
+# WebHostingTester1
 
-<!--
-**webhostingtester1/webhostingtester1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me  
+- 🎓 Student Developer passionate about **Web & Hosting**  This is an account used for hosting my projects
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Programming Languages  
+- Python  
+- HTML  
+- CSS  
+- JavaScript  
+- JSX 
+- TSX
+- *And more coming…*
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Manu11-Pro&layout=compact&theme=tokyonight)
+
+---
+
+🌐 More about me and projects on my websites!  
+
+🚀 Always Learning,Creating and Hosting!  
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Manu11-Pro&show_icons=true&theme=tokyonight)
