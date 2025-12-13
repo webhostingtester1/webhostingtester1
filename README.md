@@ -14,7 +14,7 @@
 - TSX
 - *And more coming…*
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Manu11-Pro&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=webhostingtester1&layout=compact&theme=tokyonight)
 
 ---
 
@@ -22,4 +22,4 @@
 
 🚀 Always Learning,Creating and Hosting!  
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Manu11-Pro&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=webhostingtester1&show_icons=true&theme=tokyonight)
